@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Checkout</title>
+</head>
+<body>
+<h1>Giỏ hàng</h1>
+
+<p>Số lượng sản phẩm trong giỏ: <span th:text="${size}"></span></p>
+
+<ul>
+    <li th:each="item : ${cart}" th:text="${item}"></li>
+</ul>
+
+<a th:href="@{/add-to-cart}">Thêm tiếp sản phẩm</a>
+<br><br>
+<a th:href="@{/clear-cart}">Xóa giỏ hàng</a>
+</body>
+</html>
